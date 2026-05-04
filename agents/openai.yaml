@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO/GEO Content Site Builder"
+  short_description: "Build a complete SEO/GEO content website from keywords to launch-ready blueprint"
+  default_prompt: "Use $seo-geo-content-site-builder to plan and generate a full SEO/GEO content website: domain strategy, site architecture, keyword clustering, page briefs, internal linking, technical SEO, structured data, AI-search optimization, compliance check, and launch plan."
